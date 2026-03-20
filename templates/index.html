@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Notes</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>✨ Smart Notes</h1>
+    <p class="subtitle">Hover on notes to expand them</p>
+
+    <div class="input-section">
+        <input id="noteInput" placeholder="Write something..." />
+        <button onclick="addNote()">Add</button>
+    </div>
+
+    <input id="searchInput" placeholder="Search notes..." onkeyup="loadNotes()" />
+
+    <div id="notesGrid"></div>
+
+    <p id="emptyMsg">No notes yet 😢</p>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
